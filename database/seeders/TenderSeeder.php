@@ -19,19 +19,19 @@ class TenderSeeder extends Seeder
             [
                 'slug'         => 'eset-protect-advanced-antivirus',
                 'published_at' => '2026-12-10',
-                'deadline_at'  => null,
+                'deadline_at'  => '2026-12-10',
                 'title_uz'     => '“ESET PROTECT Advanced” antivirus dasturi litsenziyalarini xarid qilish bo‘yicha tanlov',
                 'title_ru'     => 'Конкурс на закупку лицензий антивирусной программы «ESET PROTECT Advanced»',
                 'title_en'     => 'Tender for the purchase of ESET PROTECT Advanced antivirus licences',
                 'body_uz'      => '<p>“Xalq sug‘urta” aksiyadorlik jamiyati Jamiyat kompyuterlari uchun “ESET PROTECT Advanced” antivirus dasturi litsenziyalarini yetkazib beruvchi tashkilotni aniqlash maqsadida tanlov e’lon qiladi.</p>'
                     . '<p>Dastur antivirus himoyasi, Ransomware’dan himoya, IDS/IPS va Firewall, botnetdan himoya, antifishing, USB nazorati va markazlashgan boshqaruv imkoniyatlarini o‘z ichiga olishi kerak.</p>'
-                    . "<p>Litsenziyalar narxi va muddati ko‘rsatilgan tijorat takliflaringizni {$mail} elektron pochta manziliga yuborishingizni so‘raymiz.</p>",
+                    . "<p>Litsenziyalar narxi va muddati ko‘rsatilgan tijorat takliflaringizni <strong>2026-yil 10-dekabrgacha</strong> {$mail} elektron pochta manziliga yuborishingizni so‘raymiz.</p>",
                 'body_ru'      => '<p>АО «Xalq sug‘urta» объявляет конкурс по выбору поставщика лицензий антивирусной программы «ESET PROTECT Advanced» для компьютеров Общества.</p>'
                     . '<p>Программа должна включать антивирусную защиту, защиту от программ-вымогателей (Ransomware), IDS/IPS и межсетевой экран (Firewall), защиту от ботнетов, антифишинг, контроль USB-устройств и централизованное управление.</p>'
-                    . "<p>Просим направить коммерческие предложения с указанием стоимости и срока действия лицензий на электронную почту {$mail}.</p>",
+                    . "<p>Просим направить коммерческие предложения с указанием стоимости и срока действия лицензий на электронную почту {$mail} <strong>до 10 декабря 2026 года</strong>.</p>",
                 'body_en'      => '<p>Xalq Sug‘urta JSC announces a tender to select a supplier of ESET PROTECT Advanced antivirus licences for the Company’s computers.</p>'
                     . '<p>The software must include antivirus protection, ransomware protection, IDS/IPS and a firewall, botnet protection, anti-phishing, USB device control and centralised management.</p>'
-                    . "<p>Please send your commercial proposal, including the price and term of the licences, to {$mail}.</p>",
+                    . "<p>Please send your commercial proposal, including the price and term of the licences, to {$mail} <strong>by 10 December 2026</strong>.</p>",
             ],
             [
                 'slug'         => 'audit-2026-financial-statements',
