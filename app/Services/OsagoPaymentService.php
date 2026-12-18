@@ -71,7 +71,7 @@ final class OsagoPaymentService
         return true;
     }
 
-    /** Body of the ERSP payment confirmation (strings, dates Y-m-d, paidAt Y-m-d H:i:s) */
+    /** Body of ERSP /api/v3/confirm-payed (strings except agencyId, dates Y-m-d, paidAt Y-m-d H:i:s) */
     public function body(Order $order): array
     {
         $response = $order->insurances_response_data ?? [];
@@ -83,7 +83,8 @@ final class OsagoPaymentService
             'insurancePremium' => (string) (int) $order->amount,
             'startDate'        => $start->format('Y-m-d'),
             'endDate'          => Carbon::parse($order->contractEndDate ?? $start->copy()->addYear()->subDay())->format('Y-m-d'),
-            'agencyId'         => filled(config('services.insurance.osago.agency_id')) ? (string) config('services.insurance.osago.agency_id') : null,
+            // ERSP agencies reference id: a number (/api/references/agencies)
+            'agencyId'         => filled(config('services.insurance.osago.agency_id')) ? (int) config('services.insurance.osago.agency_id') : null,
             'transactionId'    => $response['osago_payment']['transaction_id'] ?? (string) Str::uuid(),
         ], fn ($v) => $v !== null);
     }

@@ -69,7 +69,7 @@ class OsagoPaymentConfirmationTest extends TestCase
                 && $body['insurancePremium'] === '192000'
                 && $body['startDate'] === '2026-10-01'
                 && $body['endDate'] === '2027-09-30'
-                && $body['agencyId'] === '17'
+                && $body['agencyId'] === 17
                 && preg_match('/^[0-9a-f-]{36}$/', $body['transactionId']) === 1;
         });
 
